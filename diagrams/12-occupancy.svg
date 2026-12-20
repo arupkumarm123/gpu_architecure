@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 940 430" width="940" height="430" font-family="Helvetica, Arial, sans-serif">
+<title>What limits how many threads an SM can hold</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="0" y="0" width="940" height="430" fill="#ffffff"/>
+<text x="470.0" y="30" font-size="19" text-anchor="middle" font-weight="bold" fill="#1f2937">What limits how many threads an SM can hold</text>
+<text x="470" y="66" font-size="14" text-anchor="middle" font-weight="normal" fill="#6b7280">Every thread block placed on an SM takes a share of fixed resources</text>
+<text x="40" y="116" font-size="15" text-anchor="start" font-weight="bold" fill="#1f2937">Register file</text>
+<text x="40" y="136" font-size="12" text-anchor="start" font-weight="normal" fill="#6b7280">threads x registers per thread</text>
+<rect x="250" y="92" width="560" height="54" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="253" y="96" width="134.0" height="46" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="320.0" y="123.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">block 0</text>
+<rect x="393.0" y="96" width="134.0" height="46" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="460.0" y="123.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">block 1</text>
+<rect x="533.0" y="96" width="134.0" height="46" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="600.0" y="123.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">block 2</text>
+<rect x="673.0" y="96" width="134.0" height="46" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="740.0" y="123.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">block 3</text>
+<text x="824" y="124" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2937">fits 4</text>
+<text x="40" y="202" font-size="15" text-anchor="start" font-weight="bold" fill="#1f2937">Shared memory</text>
+<text x="40" y="222" font-size="12" text-anchor="start" font-weight="normal" fill="#6b7280">bytes requested per block</text>
+<rect x="250" y="178" width="560" height="54" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="253" y="182" width="246.0" height="46" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="376.0" y="209.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">block 0</text>
+<rect x="505.0" y="182" width="246.0" height="46" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="628.0" y="209.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">block 1</text>
+<text x="782.0" y="210" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280">free</text>
+<text x="824" y="210" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2937">fits 2</text>
+<text x="40" y="288" font-size="15" text-anchor="start" font-weight="bold" fill="#1f2937">Warp slots</text>
+<text x="40" y="308" font-size="12" text-anchor="start" font-weight="normal" fill="#6b7280">warps per block</text>
+<rect x="250" y="264" width="560" height="54" rx="6" fill="#ffffff" stroke="#9ca3af" stroke-width="1.5"/>
+<rect x="253" y="268" width="106.0" height="46" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="306.0" y="295.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">block 0</text>
+<rect x="365.0" y="268" width="106.0" height="46" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="418.0" y="295.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">block 1</text>
+<rect x="477.0" y="268" width="106.0" height="46" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="530.0" y="295.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">block 2</text>
+<rect x="589.0" y="268" width="106.0" height="46" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="642.0" y="295.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">block 3</text>
+<text x="754.0" y="296" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280">free</text>
+<text x="824" y="296" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2937">fits 4</text>
+<rect x="40" y="352" width="860" height="58" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.5"/>
+<text x="470" y="376" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2937">The tightest resource decides. Here shared memory allows only 2 blocks, so the SM runs 2, not 4.</text>
+<text x="470" y="396" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Fewer resident warps means fewer chances to hide memory latency (previous figure).</text>
+</svg>

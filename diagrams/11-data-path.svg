@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" width="960" height="430" font-family="Helvetica, Arial, sans-serif">
+<title>Moving data to the GPU: pageable and pinned memory</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="0" y="0" width="960" height="430" fill="#ffffff"/>
+<text x="480.0" y="30" font-size="19" text-anchor="middle" font-weight="bold" fill="#1f2937">Moving data to the GPU: pageable and pinned memory</text>
+<text x="480" y="72" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Ordinary (pageable) host memory: two copies</text>
+<rect x="40" y="90" width="200" height="64" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="140.0" y="118.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Your buffer</text>
+<text x="140.0" y="134.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280">pageable; the OS may move it</text>
+<rect x="310" y="90" width="200" height="64" rx="6" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.5"/>
+<text x="410.0" y="118.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Staging buffer</text>
+<text x="410.0" y="134.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280">pinned; made by the driver</text>
+<rect x="580" y="90" width="110" height="64" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="635.0" y="118.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2937">PCI</text>
+<text x="635.0" y="135.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2937">Express</text>
+<rect x="750" y="90" width="180" height="64" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="840.0" y="127.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Device memory</text>
+<line x1="242" y1="122" x2="308" y2="122" stroke="#1f2937" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="275.0" y="115.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#6b7280">copy 1</text>
+<line x1="512" y1="122" x2="578" y2="122" stroke="#1f2937" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="545.0" y="115.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#6b7280">copy 2</text>
+<line x1="692" y1="122" x2="748" y2="122" stroke="#1f2937" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="480" y="222" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Pinned (page-locked) host memory: one copy</text>
+<rect x="40" y="240" width="200" height="64" rx="6" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.5"/>
+<text x="140.0" y="268.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Your buffer</text>
+<text x="140.0" y="284.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280">pinned; fixed physical pages</text>
+<rect x="580" y="240" width="110" height="64" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="635.0" y="268.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2937">PCI</text>
+<text x="635.0" y="285.0" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2937">Express</text>
+<rect x="750" y="240" width="180" height="64" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="840.0" y="277.0" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Device memory</text>
+<line x1="242" y1="272" x2="578" y2="272" stroke="#1f2937" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="410.0" y="265.0" font-size="11" text-anchor="middle" font-weight="normal" fill="#6b7280">direct transfer; can run asynchronously</text>
+<line x1="692" y1="272" x2="748" y2="272" stroke="#1f2937" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="40" y="334" width="890" height="72" rx="10" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="485" y="360" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">Pinned memory is faster to transfer but cannot be swapped out by the operating system.</text>
+<text x="485" y="384" font-size="13" text-anchor="middle" font-weight="bold" fill="#1f2937">Pin the buffers you transfer often. Pinning everything starves the rest of the system.</text>
+</svg>

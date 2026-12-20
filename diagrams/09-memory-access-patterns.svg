@@ -1,0 +1,150 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="Helvetica, Arial, sans-serif">
+<title>Memory access patterns: coalesced and scattered</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="0" y="0" width="960" height="520" fill="#ffffff"/>
+<text x="480.0" y="30" font-size="19" text-anchor="middle" font-weight="bold" fill="#1f2937">Memory access patterns: coalesced and scattered</text>
+<text x="250" y="70" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Coalesced: lane i reads element i</text>
+<rect x="90" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="108.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t0</text>
+<line x1="108" y1="117" x2="108" y2="158" stroke="#1f2937" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="130" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="148.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t1</text>
+<line x1="148" y1="117" x2="148" y2="158" stroke="#1f2937" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="170" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="188.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t2</text>
+<line x1="188" y1="117" x2="188" y2="158" stroke="#1f2937" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="210" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="228.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t3</text>
+<line x1="228" y1="117" x2="228" y2="158" stroke="#1f2937" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="250" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="268.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t4</text>
+<line x1="268" y1="117" x2="268" y2="158" stroke="#1f2937" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="290" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="308.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t5</text>
+<line x1="308" y1="117" x2="308" y2="158" stroke="#1f2937" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="330" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="348.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t6</text>
+<line x1="348" y1="117" x2="348" y2="158" stroke="#1f2937" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="370" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="388.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t7</text>
+<line x1="388" y1="117" x2="388" y2="158" stroke="#1f2937" stroke-width="1.3" marker-end="url(#arrow)"/>
+<rect x="84" y="160" width="328" height="40" rx="4" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<rect x="90" y="165" width="36" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<text x="108" y="185" font-size="11" text-anchor="middle" font-weight="normal" fill="#6b7280">0</text>
+<rect x="130" y="165" width="36" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<text x="148" y="185" font-size="11" text-anchor="middle" font-weight="normal" fill="#6b7280">1</text>
+<rect x="170" y="165" width="36" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<text x="188" y="185" font-size="11" text-anchor="middle" font-weight="normal" fill="#6b7280">2</text>
+<rect x="210" y="165" width="36" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<text x="228" y="185" font-size="11" text-anchor="middle" font-weight="normal" fill="#6b7280">3</text>
+<rect x="250" y="165" width="36" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<text x="268" y="185" font-size="11" text-anchor="middle" font-weight="normal" fill="#6b7280">4</text>
+<rect x="290" y="165" width="36" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<text x="308" y="185" font-size="11" text-anchor="middle" font-weight="normal" fill="#6b7280">5</text>
+<rect x="330" y="165" width="36" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<text x="348" y="185" font-size="11" text-anchor="middle" font-weight="normal" fill="#6b7280">6</text>
+<rect x="370" y="165" width="36" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<text x="388" y="185" font-size="11" text-anchor="middle" font-weight="normal" fill="#6b7280">7</text>
+<text x="250" y="222" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">one contiguous chunk  -&gt;  one memory transaction</text>
+<text x="710" y="70" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Scattered: lanes read far-apart elements</text>
+<rect x="550" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="568.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t0</text>
+<rect x="590" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="608.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t1</text>
+<rect x="630" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="648.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t2</text>
+<rect x="670" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="688.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t3</text>
+<rect x="710" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="728.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t4</text>
+<rect x="750" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="768.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t5</text>
+<rect x="790" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="808.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t6</text>
+<rect x="830" y="85" width="36" height="30" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="848.0" y="104.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">t7</text>
+<rect x="546" y="160" width="82" height="40" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="630" y="160" width="82" height="40" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="714" y="160" width="82" height="40" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="798" y="160" width="82" height="40" rx="4" fill="#fee2e2" stroke="#dc2626" stroke-width="1.5"/>
+<rect x="550.0" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="570.5" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="591.0" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="611.5" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="632.0" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="652.5" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="673.0" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="693.5" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="714.0" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="734.5" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="755.0" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="775.5" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="796.0" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="816.5" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="837.0" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<rect x="857.5" y="165" width="17" height="30" rx="2" fill="#ffffff" stroke="#9ca3af" stroke-width="1"/>
+<line x1="568" y1="117" x2="620.0" y2="163" stroke="#1f2937" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="608" y1="117" x2="784.0" y2="163" stroke="#1f2937" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="648" y1="117" x2="558.5" y2="163" stroke="#1f2937" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="688" y1="117" x2="845.5" y2="163" stroke="#1f2937" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="728" y1="117" x2="681.5" y2="163" stroke="#1f2937" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="768" y1="117" x2="743.0" y2="163" stroke="#1f2937" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="808" y1="117" x2="579.0" y2="163" stroke="#1f2937" stroke-width="1.1" marker-end="url(#arrow)"/>
+<line x1="848" y1="117" x2="804.5" y2="163" stroke="#1f2937" stroke-width="1.1" marker-end="url(#arrow)"/>
+<text x="710" y="222" font-size="13" text-anchor="middle" font-weight="normal" fill="#1f2937">four separate chunks  -&gt;  four transactions for the same work</text>
+<line x1="40" y1="250" x2="920" y2="250" stroke="#6b7280" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="480" y="280" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Data layout decides the pattern</text>
+<text x="130" y="318" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2937">Array of structs</text>
+<rect x="300" y="298" width="42" height="32" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="321.0" y="318.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">x0</text>
+<rect x="346" y="298" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="367.0" y="318.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">y0</text>
+<rect x="392" y="298" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="413.0" y="318.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">z0</text>
+<rect x="438" y="298" width="42" height="32" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="459.0" y="318.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">x1</text>
+<rect x="484" y="298" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="505.0" y="318.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">y1</text>
+<rect x="530" y="298" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="551.0" y="318.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">z1</text>
+<rect x="576" y="298" width="42" height="32" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="597.0" y="318.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">x2</text>
+<rect x="622" y="298" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="643.0" y="318.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">y2</text>
+<rect x="668" y="298" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="689.0" y="318.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">z2</text>
+<rect x="714" y="298" width="42" height="32" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="735.0" y="318.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">x3</text>
+<rect x="760" y="298" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="781.0" y="318.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">y3</text>
+<rect x="806" y="298" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="827.0" y="318.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">z3</text>
+<text x="130" y="352" font-size="12" text-anchor="start" font-weight="normal" fill="#6b7280">reading every x skips over y and z: wasted bandwidth</text>
+<text x="130" y="404" font-size="13" text-anchor="start" font-weight="bold" fill="#1f2937">Struct of arrays</text>
+<rect x="300" y="384" width="42" height="32" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="321.0" y="404.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">x0</text>
+<rect x="490" y="384" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="511.0" y="404.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">y0</text>
+<rect x="680" y="384" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="701.0" y="404.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">z0</text>
+<rect x="346" y="384" width="42" height="32" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="367.0" y="404.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">x1</text>
+<rect x="536" y="384" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="557.0" y="404.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">y1</text>
+<rect x="726" y="384" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="747.0" y="404.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">z1</text>
+<rect x="392" y="384" width="42" height="32" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="413.0" y="404.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">x2</text>
+<rect x="582" y="384" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="603.0" y="404.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">y2</text>
+<rect x="772" y="384" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="793.0" y="404.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">z2</text>
+<rect x="438" y="384" width="42" height="32" rx="6" fill="#ffedd5" stroke="#ea580c" stroke-width="1.5"/>
+<text x="459.0" y="404.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">x3</text>
+<rect x="628" y="384" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="649.0" y="404.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">y3</text>
+<rect x="818" y="384" width="42" height="32" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="839.0" y="404.0" font-size="12" text-anchor="middle" font-weight="normal" fill="#1f2937">z3</text>
+<text x="130" y="438" font-size="12" text-anchor="start" font-weight="normal" fill="#6b7280">reading every x touches one dense run: every byte fetched is used</text>
+<text x="480" y="492" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Neighbouring threads should touch neighbouring memory.</text>
+</svg>

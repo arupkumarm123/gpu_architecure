@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 400" width="960" height="400" font-family="Helvetica, Arial, sans-serif">
+<title>The graphics pipeline that shaped the GPU</title>
+<defs><marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1f2937"/></marker></defs>
+<rect x="0" y="0" width="960" height="400" fill="#ffffff"/>
+<text x="480.0" y="30" font-size="19" text-anchor="middle" font-weight="bold" fill="#1f2937">The graphics pipeline that shaped the GPU</text>
+<rect x="30" y="80" width="108" height="90" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="84.0" y="112.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Vertex</text>
+<text x="84.0" y="130.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">data</text>
+<text x="84.0" y="146.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280">triangles</text>
+<line x1="140" y1="125" x2="160" y2="125" stroke="#1f2937" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="162" y="80" width="108" height="90" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="216.0" y="112.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Vertex</text>
+<text x="216.0" y="130.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">shader</text>
+<text x="216.0" y="146.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280">per vertex</text>
+<line x1="272" y1="125" x2="292" y2="125" stroke="#1f2937" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="294" y="80" width="108" height="90" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="348.0" y="112.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Primitive</text>
+<text x="348.0" y="130.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">assembly</text>
+<text x="348.0" y="146.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280">fixed</text>
+<line x1="404" y1="125" x2="424" y2="125" stroke="#1f2937" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="426" y="80" width="108" height="90" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="480.0" y="121.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Rasteriser</text>
+<text x="480.0" y="137.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280">fixed</text>
+<line x1="536" y1="125" x2="556" y2="125" stroke="#1f2937" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="558" y="80" width="108" height="90" rx="6" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="612.0" y="112.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Fragment</text>
+<text x="612.0" y="130.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">shader</text>
+<text x="612.0" y="146.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280">per pixel</text>
+<line x1="668" y1="125" x2="688" y2="125" stroke="#1f2937" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="690" y="80" width="108" height="90" rx="6" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="744.0" y="112.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Output</text>
+<text x="744.0" y="130.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">merger</text>
+<text x="744.0" y="146.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280">depth, blend</text>
+<line x1="800" y1="125" x2="820" y2="125" stroke="#1f2937" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="822" y="80" width="108" height="90" rx="6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5"/>
+<text x="876.0" y="112.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Frame</text>
+<text x="876.0" y="130.5" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">buffer</text>
+<text x="876.0" y="146.5" font-size="12" text-anchor="middle" font-weight="normal" fill="#6b7280">image</text>
+<rect x="30" y="200" width="16" height="16" rx="3" fill="#dbeafe" stroke="#2563eb" stroke-width="1.5"/>
+<text x="54" y="213" font-size="13" text-anchor="start" font-weight="normal" fill="#1f2937">programmable stage: a small program run once per element</text>
+<rect x="500" y="200" width="16" height="16" rx="3" fill="#f3f4f6" stroke="#9ca3af" stroke-width="1.5"/>
+<text x="524" y="213" font-size="13" text-anchor="start" font-weight="normal" fill="#1f2937">fixed-function stage</text>
+<rect x="30" y="240" width="900" height="135" rx="10" fill="#fef9c3" stroke="#ca8a04" stroke-width="1.5"/>
+<text x="480" y="268" font-size="15" text-anchor="middle" font-weight="bold" fill="#1f2937">Why this pipeline led to massively parallel hardware</text>
+<text x="480" y="296" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937">A frame has millions of vertices and pixels. Each one runs the SAME short program,</text>
+<text x="480" y="318" font-size="14" text-anchor="middle" font-weight="normal" fill="#1f2937">and the result for one does not depend on the result for another.</text>
+<text x="480" y="350" font-size="14" text-anchor="middle" font-weight="bold" fill="#1f2937">Same program + independent data + huge count = one instruction stream driving many lanes.</text>
+</svg>
